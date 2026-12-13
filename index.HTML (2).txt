@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premiumnumbers.LK | VIP & Premium Mobile Numbers in Sri Lanka</title>
+<meta name="description" content="Sri Lanka's leading store for premium, VIP, gold and platinum mobile numbers. Dialog, Hutch, Mobitel & Airtel numbers for sale.">
+<style>
+:root{
+  --black:#080808; --gold:#D4AF37; --gold-light:#f0d878; --white:#FFFFFF;
+  --dark:#151515; --dark2:#1e1e1e; --grey:#9a9a9a; --radius:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--black);color:var(--white);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{width:min(1200px,92%);margin:0 auto}
+h1,h2,h3{font-weight:700;letter-spacing:.5px}
+.gold{color:var(--gold)}
+.section{padding:80px 0}
+.section-title{text-align:center;font-size:2.2rem;margin-bottom:10px;text-transform:uppercase}
+.section-title span{color:var(--gold)}
+.section-sub{text-align:center;color:var(--grey);margin-bottom:45px;font-size:1.05rem}
+.divider{width:70px;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:15px auto 0}
+/* ---------- NAVBAR ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(8,8,8,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(212,175,55,.25)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:1px}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
+.nav-links a{color:#ddd;font-size:.95rem;transition:.3s;position:relative}
+.nav-links a:hover{color:var(--gold)}
+.nav-links a::after{content:'';position:absolute;bottom:-6px;left:0;width:0;height:2px;background:var(--gold);transition:.3s}
+.nav-links a:hover::after{width:100%}
+.nav-icons{display:flex;gap:18px;align-items:center}
+.icon-btn{background:none;border:none;color:#fff;font-size:1.2rem;cursor:pointer;position:relative;transition:.3s}
+.icon-btn:hover{color:var(--gold)}
+.cart-count{position:absolute;top:-8px;right:-10px;background:var(--gold);color:#000;font-size:.68rem;font-weight:700;min-width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.hamburger{display:none;background:none;border:none;color:var(--gold);font-size:1.6rem;cursor:pointer}
+/* ---------- HERO ---------- */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;background:radial-gradient(circle at 50% 30%,rgba(212,175,55,.12),transparent 55%),var(--black);padding:140px 0 80px;overflow:hidden}
+.hero::before{content:'071 234 5678 ✦ 077 777 7777 ✦ 070 111 1000';position:absolute;top:12%;left:50%;transform:translateX(-50%);font-size:1rem;color:rgba(212,175,55,.08);white-space:nowrap;letter-spacing:8px;font-weight:700}
+.hero-badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:8px 22px;border-radius:30px;font-size:.8rem;letter-spacing:3px;margin-bottom:26px;text-transform:uppercase;animation:fadeDown 1s ease}
+.hero h1{font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.15;margin-bottom:18px;animation:fadeUp 1s .2s ease both}
+.hero h1 span{background:linear-gradient(120deg,var(--gold),var(--gold-light),var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:var(--grey);font-size:1.15rem;margin-bottom:36px;animation:fadeUp 1s .4s ease both}
+.btn{display:inline-block;padding:15px 38px;border-radius:40px;font-weight:700;font-size:.95rem;cursor:pointer;transition:.35s;border:none;letter-spacing:.5px}
+.btn-gold{background:linear-gradient(120deg,var(--gold),#b8962e);color:#000;box-shadow:0 8px 25px rgba(212,175,55,.35)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 14px 35px rgba(212,175,55,.5)}
+.btn-outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.btn-outline:hover{background:var(--gold);color:#000}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;animation:fadeUp 1s .6s ease both}
+.hero-stats{display:flex;gap:50px;justify-content:center;margin-top:60px;flex-wrap:wrap;animation:fadeUp 1s .8s ease both}
+.hero-stats div{text-align:center}
+.hero-stats b{font-size:1.9rem;color:var(--gold);display:block}
+.hero-stats small{color:var(--grey);letter-spacing:1px;text-transform:uppercase;font-size:.72rem}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+/* ---------- CATEGORIES ---------- */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.cat-card{background:linear-gradient(145deg,var(--dark),var(--dark2));border:1px solid rgba(212,175,55,.15);border-radius:var(--radius);padding:34px 26px;text-align:center;cursor:pointer;transition:.4s;position:relative;overflow:hidden}
+.cat-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,rgba(212,175,55,.15),transparent 60%);opacity:0;transition:.4s}
+.cat-card:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.cat-card:hover::before{opacity:1}
+.cat-card .cat-icon{font-size:2.6rem;margin-bottom:14px}
+.cat-card h3{font-size:1.15rem;margin-bottom:8px}
+.cat-card p{color:var(--grey);font-size:.85rem}
+.cat-card .count{display:inline-block;margin-top:14px;color:var(--gold);font-size:.8rem;letter-spacing:1px}
+</style>
+<style>
+/* ---------- PRODUCT CARDS ---------- */
+.toolbar{background:var(--dark);border:1px solid rgba(212,175,55,.2);border-radius:var(--radius);padding:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:38px}
+.toolbar input,.toolbar select{background:var(--black);border:1px solid #333;color:#fff;padding:12px 16px;border-radius:10px;font-size:.9rem;outline:none;transition:.3s;flex:1;min-width:140px}
+.toolbar input:focus,.toolbar select:focus{border-color:var(--gold)}
+.toolbar .chk{display:flex;align-items:center;gap:8px;font-size:.85rem;color:var(--grey);white-space:nowrap;cursor:pointer}
+.toolbar .chk input{min-width:auto;accent-color:var(--gold);width:16px;height:16px;flex:none;padding:0}
+.p-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:26px}
+.p-card{background:linear-gradient(160deg,var(--dark),#101010);border:1px solid rgba(212,175,55,.18);border-radius:var(--radius);padding:26px 22px;position:relative;transition:.4s;animation:cardIn .5s ease both}
+@keyframes cardIn{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+.p-card:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 20px 45px rgba(0,0,0,.65),0 0 0 1px rgba(212,175,55,.3)}
+.p-card.sold{opacity:.55}
+.badge{position:absolute;top:16px;left:-6px;background:linear-gradient(120deg,var(--gold),#b8962e);color:#000;font-size:.66rem;font-weight:800;padding:5px 14px;letter-spacing:1px;text-transform:uppercase;border-radius:0 12px 12px 0}
+.badge.sold-badge{background:#8b1a1a;color:#fff}
+.p-provider{display:flex;align-items:center;gap:8px;color:var(--grey);font-size:.8rem;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px}
+.dot{width:10px;height:10px;border-radius:50%}
+.dot-Dialog{background:#e60000}.dot-Mobitel{background:#0a6cff}.dot-Hutch{background:#ff6a00}.dot-Airtel{background:#e6007e}
+.p-number{font-size:1.55rem;font-weight:800;letter-spacing:2px;margin-bottom:6px;font-family:'Courier New',monospace}
+.p-pattern{font-size:.8rem;color:var(--gold);letter-spacing:1px;margin-bottom:18px;min-height:18px}
+.p-price-row{display:flex;align-items:baseline;gap:10px;margin-bottom:20px}
+.p-price{font-size:1.5rem;font-weight:800;color:var(--gold)}
+.p-old-price{color:#666;text-decoration:line-through;font-size:.95rem}
+.p-actions{display:grid;grid-template-columns:1fr 44px;gap:10px}
+.p-actions .btn{padding:12px 10px;font-size:.82rem;text-align:center}
+.wish-btn{background:var(--black);border:1px solid #333;border-radius:10px;color:#888;font-size:1.05rem;cursor:pointer;transition:.3s}
+.wish-btn:hover,.wish-btn.active{color:#ff4d6d;border-color:#ff4d6d}
+.p-status{font-size:.72rem;letter-spacing:1px;text-transform:uppercase;margin-top:14px;display:flex;align-items:center;gap:6px}
+.p-status.avail{color:#4ade80}.p-status.soldtxt{color:#f87171}
+/* ---------- OFFERS ---------- */
+#offers{background:linear-gradient(180deg,var(--dark),var(--black))}
+/* ---------- REVIEWS ---------- */
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.rev-card{background:var(--dark);border:1px solid rgba(212,175,55,.15);border-radius:var(--radius);padding:32px;transition:.35s}
+.rev-card:hover{border-color:var(--gold);transform:translateY(-6px)}
+.stars{color:var(--gold);font-size:1.05rem;letter-spacing:3px;margin-bottom:16px}
+.rev-card p{color:#cfcfcf;line-height:1.7;font-style:italic;margin-bottom:20px}
+.rev-card b{color:var(--gold)}
+.rev-card small{display:block;color:var(--grey);margin-top:4px}
+/* ---------- CONTACT ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:50px}
+.contact-info h3{font-size:1.4rem;margin-bottom:20px}
+.c-item{display:flex;gap:16px;align-items:flex-start;margin-bottom:24px;color:#cfcfcf}
+.c-item .ic{width:46px;height:46px;border-radius:12px;background:rgba(212,175,55,.12);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex:none;border:1px solid rgba(212,175,55,.3)}
+form.contact-form{background:var(--dark);border:1px solid rgba(212,175,55,.2);border-radius:var(--radius);padding:34px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.82rem;color:var(--grey);margin-bottom:8px;letter-spacing:1px;text-transform:uppercase}
+.field input,.field textarea,.field select{width:100%;background:var(--black);border:1px solid #333;color:#fff;padding:13px 16px;border-radius:10px;font-size:.92rem;outline:none;transition:.3s;font-family:inherit}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold)}
+.field textarea{resize:vertical;min-height:110px}
+/* ---------- FOOTER ---------- */
+footer{background:#0c0c0c;border-top:1px solid rgba(212,175,55,.2);padding:60px 0 0}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:40px;padding-bottom:45px}
+.f-grid h4{color:var(--gold);margin-bottom:18px;font-size:1rem;letter-spacing:1px;text-transform:uppercase}
+.f-grid ul{list-style:none}
+.f-grid ul li{margin-bottom:10px}
+.f-grid ul a{color:#aaa;font-size:.9rem;transition:.3s;cursor:pointer}
+.f-grid ul a:hover{color:var(--gold)}
+.f-grid p{color:#888;font-size:.9rem;line-height:1.7}
+.socials{display:flex;gap:12px;margin-top:18px}
+.socials a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(212,175,55,.4);display:flex;align-items:center;justify-content:center;color:var(--gold);transition:.3s}
+.socials a:hover{background:var(--gold);color:#000;transform:translateY(-3px)}
+.f-bottom{border-top:1px solid #222;padding:20px 0;text-align:center;color:#666;font-size:.82rem}
+/* ---------- CART DRAWER ---------- */
+.drawer-bg{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(3px);z-index:1500;opacity:0;pointer-events:none;transition:.35s}
+.drawer-bg.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:-420px;width:400px;max-width:92vw;height:100vh;background:var(--dark);z-index:1600;transition:.4s cubic-bezier(.7,0,.3,1);display:flex;flex-direction:column;border-left:1px solid rgba(212,175,55,.3)}
+.drawer.open{right:0}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid #2a2a2a}
+.drawer-head h3{color:var(--gold)}
+.drawer-body{flex:1;overflow-y:auto;padding:20px 24px}
+.cart-item{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--black);border:1px solid #2a2a2a;border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.cart-item .num{font-family:monospace;font-weight:700;font-size:.95rem}
+.cart-item .pr{color:var(--gold);font-size:.85rem}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:24px;height:24px;border-radius:6px;border:1px solid #444;background:none;color:#fff;cursor:pointer;transition:.25s}
+.qty button:hover{border-color:var(--gold);color:var(--gold)}
+.rm{background:none;border:none;color:#f87171;cursor:pointer;font-size:1rem}
+.drawer-foot{padding:22px 24px;border-top:1px solid #2a2a2a}
+.total-row{display:flex;justify-content:space-between;font-size:1.15rem;margin-bottom:16px}
+.total-row b{color:var(--gold)}
+.empty{text-align:center;color:var(--grey);padding:50px 10px}
+/* ---------- MODALS ---------- */
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.8);backdrop-filter:blur(4px);z-index:1700;display:none;align-items:center;justify-content:center;padding:20px}
+.modal-bg.open{display:flex;animation:fadeUp .3s ease}
+.modal{background:var(--dark);border:1px solid rgba(212,175,55,.35);border-radius:16px;width:100%;max-width:520px;max-height:90vh;overflow-y:auto;padding:34px;animation:cardIn .35s ease}
+.modal h3{color:var(--gold);margin-bottom:22px;font-size:1.3rem}
+.modal .close-x{float:right;background:none;border:none;color:#888;font-size:1.4rem;cursor:pointer}
+.modal .close-x:hover{color:var(--gold)}
+/* ---------- ADMIN ---------- */
+.admin-wrap{max-width:1100px}
+.admin-tabs{display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap}
+.admin-tabs button{background:var(--black);border:1px solid #333;color:#ccc;padding:10px 20px;border-radius:10px;cursor:pointer;font-size:.85rem;transition:.3s}
+.admin-tabs button.active,.admin-tabs button:hover{border-color:var(--gold);color:var(--gold)}
+.stat-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:28px}
+.stat-card{background:linear-gradient(145deg,var(--dark2),var(--dark));border:1px solid rgba(212,175,55,.25);border-radius:14px;padding:22px;text-align:center}
+.stat-card b{font-size:1.8rem;color:var(--gold);display:block}
+.stat-card small{color:var(--grey);text-transform:uppercase;letter-spacing:1px;font-size:.72rem}
+.admin-table{width:100%;border-collapse:collapse;font-size:.86rem}
+.admin-table th{color:var(--gold);text-align:left;padding:12px 10px;border-bottom:1px solid rgba(212,175,55,.3);letter-spacing:1px;text-transform:uppercase;font-size:.72rem}
+.admin-table td{padding:12px 10px;border-bottom:1px solid #242424;color:#ddd}
+.admin-table tr:hover td{background:rgba(212,175,55,.04)}
+.tbl-btn{padding:6px 12px;border-radius:8px;border:1px solid #444;background:none;color:#ccc;cursor:pointer;font-size:.75rem;margin-right:6px;transition:.25s}
+.tbl-btn:hover{border-color:var(--gold);color:var(--gold)}
+.tbl-btn.del:hover{border-color:#f87171;color:#f87171}
+.st-sold{color:#f87171}.st-avail{color:#4ade80}
+/* ---------- FLOATING WA ---------- */
+.wa-float{position:fixed;bottom:26px;right:26px;width:58px;height:58px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:1400;box-shadow:0 8px 25px rgba(37,211,102,.4);transition:.3s;animation:waPulse 2.5s infinite}
+.wa-float:hover{transform:scale(1.1)}
+@keyframes waPulse{0%,100%{box-shadow:0 8px 25px rgba(37,211,102,.4)}50%{box-shadow:0 8px 35px rgba(37,211,102,.7)}}
+/* ---------- TOAST ---------- */
+#toast{position:fixed;bottom:30px;left:50%;transform:translate(-50%,100px);background:var(--gold);color:#000;padding:14px 30px;border-radius:40px;font-weight:700;z-index:2000;transition:.4s;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#toast.show{transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(40px);transition:.8s ease}
+.reveal.visible{opacity:1;transform:none}
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:900px){
+  .contact-grid{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  .hamburger{display:block}
+  .nav-links{position:fixed;top:64px;left:0;right:0;background:#0c0c0c;flex-direction:column;padding:26px 0;gap:20px;border-bottom:1px solid rgba(212,175,55,.3);transform:translateY(-130%);transition:.4s;z-index:990}
+  .nav-links.open{transform:none}
+  .hero-stats{gap:26px}
+  .section{padding:56px 0}
+}
+@media(max-width:520px){.f-grid{grid-template-columns:1fr}.toolbar input,.toolbar select{min-width:100%}}
+</style>
+<base target="_blank">
+</head>
+<body>
+<!-- ================= NAVBAR ================= -->
+<header>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">Premium<span>numbers</span>.LK</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a onclick="openAdmin()" style="cursor:pointer;color:var(--gold)">Admin</a></li>
+      </ul>
+      <div class="nav-icons">
+        <button class="icon-btn" onclick="toggleDrawer(true)" title="Cart">🛒<span class="cart-count" id="cartCount">0</span></button>
+        <button class="icon-btn" onclick="toggleDrawer(true)" title="Wishlist" style="display:none">♡</button>
+        <button class="hamburger" onclick="toggleMenu()">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-badge">Sri Lanka's #1 VIP Number Store</div>
+    <h1>Find Your <span>Perfect VIP Number</span></h1>
+    <p>Exclusive Premium & VIP Mobile Numbers in Sri Lanka</p>
+    <div class="hero-btns">
+      <a href="#shop" class="btn btn-gold">Shop Now →</a>
+      <a href="#offers" class="btn btn-outline">Special Offers</a>
+    </div>
+    <div class="hero-stats">
+      <div><b id="statNums">500+</b><small>Numbers</small></div>
+      <div><b>4.9★</b><small>Rating</small></div>
+      <div><b>2000+</b><small>Customers</small></div>
+      <div><b>24/7</b><small>Support</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="section" id="categories">
+  <div class="container">
+    <h2 class="section-title">Popular <span>Categories</span></h2>
+    <p class="section-sub">Choose from the finest collection across all networks</p>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- ================= SHOP ================= -->
+<section class="section" id="shop" style="background:linear-gradient(180deg,var(--black),#0d0d0d)">
+  <div class="container">
+    <h2 class="section-title">Browse <span>Numbers</span></h2>
+    <p class="section-sub">Search, filter and find your lucky number</p>
+    <div class="toolbar">
+      <input type="text" id="searchInput" placeholder="🔍 Search number (e.g. 777, 077...)">
+      <select id="filterNetwork">
+        <option value="">All Networks</option>
+        <option>Dialog</option><option>Hutch</option>
+        <option>Mobitel</option><option>Airtel</option>
+      </select>
+      <input type="number" id="filterMin" placeholder="Min Rs." min="0">
+      <input type="number" id="filterMax" placeholder="Max Rs." min="0">
+      <select id="sortSelect">
+        <option value="featured">Sort: Featured</option>
+        <option value="low">Price: Low → High</option>
+        <option value="high">Price: High → Low</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="chkVIP"> VIP Patterns Only</label>
+      <label class="chk"><input type="checkbox" id="chkAvail"> In Stock Only</label>
+    </div>
+    <div class="p-grid" id="productGrid"></div>
+    <p id="noResults" style="text-align:center;color:var(--grey);display:none;padding:40px 0">No numbers match your search. Try different filters.</p>
+  </div>
+</section>
+
+<!-- ================= FEATURED ================= -->
+<section class="section" id="featured">
+  <div class="container">
+    <h2 class="section-title">Featured <span>VIP Numbers</span></h2>
+    <p class="section-sub">Handpicked premium numbers, updated regularly</p>
+    <div class="p-grid" id="featuredGrid"></div>
+  </div>
+</section>
+
+<!-- ================= LATEST ================= -->
+<section class="section" id="latest" style="background:linear-gradient(180deg,#0d0d0d,var(--black))">
+  <div class="container">
+    <h2 class="section-title">Latest <span>Arrivals</span></h2>
+    <p class="section-sub">Fresh numbers just added to our collection</p>
+    <div class="p-grid" id="latestGrid"></div>
+  </div>
+</section>
+
+<!-- ================= OFFERS ================= -->
+<section class="section" id="offers">
+  <div class="container">
+    <h2 class="section-title">Special <span>Offers</span></h2>
+    <p class="section-sub">Limited-time deals on selected premium numbers</p>
+    <div class="p-grid" id="offersGrid"></div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="section" id="reviews">
+  <div class="container">
+    <h2 class="section-title">Customer <span>Reviews</span></h2>
+    <p class="section-sub">Trusted by thousands of customers across Sri Lanka</p>
+    <div class="rev-grid">
+      <div class="rev-card reveal"><div class="stars">★★★★★</div><p>"Purchased 077 777 7777 for my business. Smooth transaction over WhatsApp and the number was activated the same day. Highly professional service!"</p><b>Kasun Perera</b><small>Colombo — Business Owner</small></div>
+      <div class="rev-card reveal"><div class="stars">★★★★★</div><p>"Best prices in Sri Lanka for VIP numbers. I compared many sellers and Premiumnumbers.LK gave me the best deal on my Hutch platinum number."</p><b>Nadeesha Fernando</b><small>Kandy — Marketing Executive</small></div>
+      <div class="rev-card reveal"><div class="stars">★★★★★</div><p>"The website made it so easy to filter and find a number with my lucky digits. Checkout was quick and support replied within minutes on WhatsApp."</p><b>Tharindu Silva</b><small>Galle — Entrepreneur</small></div>
+      <div class="rev-card reveal"><div class="stars">★★★★★</div><p>"Bought a gold number for my father's birthday. They handled everything perfectly. Genuine seller — I've already recommended them to friends."</p><b>Asanka Jayasinghe</b><small>Jaffna — Doctor</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact" style="background:linear-gradient(180deg,var(--black),#0d0d0d)">
+  <div class="container">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <p class="section-sub">Have a question? We're here to help 24/7</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Contact <span class="gold">Information</span></h3>
+        <div class="c-item"><div class="ic">📞</div><div><b>Phone / WhatsApp</b><br><span id="contactPhone">+94 77 123 4567</span></div></div>
+        <div class="c-item"><div class="ic">✉️</div><div><b>Email</b><br>info@premiumnumbers.lk</div></div>
+        <div class="c-item"><div class="ic">📍</div><div><b>Location</b><br>Colombo 03, Sri Lanka</div></div>
+        <div class="c-item"><div class="ic">🕐</div><div><b>Working Hours</b><br>Open 24/7 — Online Store</div></div>
+        <div class="socials">
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="Instagram">◎</a>
+          <a href="#" title="TikTok">♪</a>
+          <a href="#" onclick="openWhatsAppGeneral();return false" title="WhatsApp">✆</a>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="submitContact(event)">
+        <div class="field"><label>Your Name</label><input type="text" id="cName" required placeholder="e.g. Kasun Perera"></div>
+        <div class="field"><label>Phone Number</label><input type="tel" id="cPhone" required placeholder="07X XXX XXXX"></div>
+        <div class="field"><label>Your Message</label><textarea id="cMsg" required placeholder="Tell us which number you're interested in..."></textarea></div>
+        <button class="btn btn-gold" type="submit" style="width:100%">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="f-grid">
+      <div>
+        <a href="#home" class="logo" style="font-size:1.3rem">Premium<span>numbers</span>.LK</a>
+        <p style="margin-top:16px">Sri Lanka's most trusted destination for premium, VIP, gold and platinum mobile numbers. Quality guaranteed, service unmatched.</p>
+      </div>
+      <div><h4>Quick Links</h4><ul>
+        <li><a href="#shop">Shop Numbers</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#offers">Special Offers</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul></div>
+      <div><h4>Legal</h4><ul>
+        <li><a onclick="openModal('privacyModal');return false">Privacy Policy</a></li>
+        <li><a onclick="openModal('termsModal');return false">Terms & Conditions</a></li>
+        <li><a onclick="openAdmin();return false">Admin Dashboard</a></li>
+      </ul></div>
+      <div><h4>Newsletter</h4><p>Subscribe for exclusive VIP number drops.</p>
+        <form style="display:flex;gap:8px;margin-top:14px" onsubmit="subscribeNews(event)">
+          <input type="email" id="newsEmail" placeholder="Your email" required style="flex:1;background:var(--dark);border:1px solid #333;border-radius:10px;padding:11px 14px;color:#fff;outline:none">
+          <button class="btn btn-gold" style="padding:11px 18px">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="f-bottom">© 2026 Premiumnumbers.LK — All Rights Reserved. Made with ❤️ in Sri Lanka.</div>
+  </div>
+</footer>
+<!-- ================= CART DRAWER ================= -->
+<div class="drawer-bg" id="drawerBg" onclick="toggleDrawer(false)"></div>
+<aside class="drawer" id="cartDrawer">
+  <div class="drawer-head"><h3>🛒 Your Cart</h3><button class="icon-btn" onclick="toggleDrawer(false)">✕</button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot">
+    <div class="total-row"><span>Total</span><b id="cartTotal">Rs. 0</b></div>
+    <button class="btn btn-gold" style="width:100%" onclick="openCheckout()">Proceed to Checkout →</button>
+  </div>
+</aside>
+
+<!-- ================= CHECKOUT MODAL ================= -->
+<div class="modal-bg" id="checkoutModal">
+  <div class="modal">
+    <button class="close-x" onclick="closeModal('checkoutModal')">✕</button>
+    <h3>Checkout — Order Summary</h3>
+    <div id="checkoutSummary" style="margin-bottom:20px"></div>
+    <div class="field"><label>Full Name</label><input type="text" id="coName" required placeholder="Your name"></div>
+    <div class="field"><label>Phone Number</label><input type="tel" id="coPhone" required placeholder="07X XXX XXXX"></div>
+    <div class="field"><label>Delivery / Note</label><textarea id="coNote" placeholder="Any special instructions..."></textarea></div>
+    <button class="btn btn-gold" style="width:100%" onclick="placeOrder()">Confirm Order</button>
+  </div>
+</div>
+
+<!-- ================= SUCCESS MODAL ================= -->
+<div class="modal-bg" id="successModal">
+  <div class="modal" style="text-align:center">
+    <div style="font-size:3.5rem;margin-bottom:14px">✅</div>
+    <h3>Order Placed Successfully!</h3>
+    <p style="color:var(--grey);margin-bottom:24px" id="successMsg">Thank you for your order. Our team will contact you shortly to complete the transfer.</p>
+    <button class="btn btn-gold" onclick="closeModal('successModal')">Continue Shopping</button>
+  </div>
+</div>
+
+<!-- ================= ADMIN MODAL ================= -->
+<div class="modal-bg" id="adminModal">
+  <div class="modal admin-wrap" style="max-width:980px">
+    <button class="close-x" onclick="closeModal('adminModal')">✕</button>
+    <h3>⚙️ Admin Dashboard</h3>
+    <div id="adminLogin">
+      <div class="field"><label>Admin Password</label><input type="password" id="adminPass" placeholder="Enter password (default: admin123)"></div>
+      <button class="btn btn-gold" style="width:100%" onclick="adminLogin()">Login</button>
+    </div>
+    <div id="adminPanel" style="display:none">
+      <div class="admin-tabs">
+        <button class="active" onclick="adminTab('products',this)">📦 Products</button>
+        <button onclick="adminTab('orders',this)">🧾 Orders</button>
+        <button onclick="adminLogout()" style="margin-left:auto">Logout</button>
+      </div>
+      <div id="tab-products">
+        <div class="stat-cards">
+          <div class="stat-card"><b id="aTotal">0</b><small>Total Products</small></div>
+          <div class="stat-card"><b id="aAvail">0</b><small>Available</small></div>
+          <div class="stat-card"><b id="aSold">0</b><small>Sold</small></div>
+          <div class="stat-card"><b id="aSales">Rs. 0</b><small>Total Sales</small></div>
+        </div>
+        <form id="productForm" style="background:var(--black);border:1px solid #2a2a2a;border-radius:12px;padding:20px;margin-bottom:24px" onsubmit="saveProduct(event)">
+          <input type="hidden" id="pId">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px">
+            <div class="field"><label>Number *</label><input type="text" id="pNumber" required placeholder="07X XXX XXXX"></div>
+            <div class="field"><label>Price (Rs.) *</label><input type="number" id="pPrice" required min="0" placeholder="4500"></div>
+            <div class="field"><label>Network *</label><select id="pNetwork"><option>Dialog</option><option>Hutch</option><option>Mobitel</option><option>Airtel</option></select></div>
+            <div class="field"><label>Category</label><select id="pCategory"><option>VIP</option><option>Gold</option><option>Platinum</option><option>Special</option></select></div>
+            <div class="field"><label>Old Price (offer)</label><input type="number" id="pOldPrice" min="0" placeholder="Optional"></div>
+            <div class="field"><label>Product Image</label><input type="file" id="pImage" accept="image/*"></div>
+          </div>
+          <label class="chk" style="margin-bottom:16px"><input type="checkbox" id="pFeatured"> Featured on homepage</label>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button type="submit" class="btn btn-gold" style="padding:11px 26px">💾 Save Product</button>
+            <button type="button" class="btn btn-outline" style="padding:11px 26px" onclick="resetProductForm()">Clear</button>
+          </div>
+        </form>
+        <div style="overflow-x:auto">
+        <table class="admin-table">
+          <thead><tr><th>Number</th><th>Network</th><th>Category</th><th>Price</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody id="adminTableBody"></tbody>
+        </table>
+        </div>
+      </div>
+      <div id="tab-orders" style="display:none">
+        <div style="overflow-x:auto">
+        <table class="admin-table">
+          <thead><tr><th>Date</th><th>Customer</th><th>Items</th><th>Total</th><th>Action</th></tr></thead>
+          <tbody id="ordersTableBody"></tbody>
+        </table>
+        </div>
+        <p id="noOrders" style="text-align:center;color:var(--grey);padding:30px 0;display:none">No orders yet.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PRIVACY / TERMS MODALS ================= -->
+<div class="modal-bg" id="privacyModal">
+  <div class="modal">
+    <button class="close-x" onclick="closeModal('privacyModal')">✕</button>
+    <h3>Privacy Policy</h3>
+    <p style="color:#ccc;line-height:1.8;font-size:.9rem">
+    Premiumnumbers.LK respects your privacy. Personal information collected (name, phone, email) is used solely for processing orders and customer support. We never sell or share your data with third parties. Payment and number-transfer details are handled securely. Cart and preference data is stored locally in your browser (Local Storage) and never transmitted. By using this website you consent to this policy. For any privacy concerns, contact us at info@premiumnumbers.lk.</p>
+  </div>
+</div>
+<div class="modal-bg" id="termsModal">
+  <div class="modal">
+    <button class="close-x" onclick="closeModal('termsModal')">✕</button>
+    <h3>Terms & Conditions</h3>
+    <p style="color:#ccc;line-height:1.8;font-size:.9rem">
+    1. All numbers are sold on a first-come, first-served basis.<br>
+    2. Prices are listed in Sri Lankan Rupees (LKR / Rs.) and may change without notice.<br>
+    3. Number ownership transfer is completed after payment confirmation, typically within 24 hours.<br>
+    4. Once a number is marked as Sold, the sale is final.<br>
+    5. We guarantee all numbers are legally owned and transferable through the respective network provider.<br>
+    6. Premiumnumbers.LK is not responsible for delays caused by network providers during transfer.<br>
+    7. By placing an order you agree to these terms.</p>
+  </div>
+</div>
+
+<!-- WhatsApp floating button -->
+<a class="wa-float" id="waFloat" target="_blank" title="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.3c1.9 1 4 1.6 6.2 1.6h.5c6.6 0 12-5.3 12-11.9S22.6 3 16 3zm6.9 16.9c-.3.8-1.7 1.6-2.4 1.7-.6.1-1.4.1-2.3-.1-.5-.2-1.2-.4-2-.8-3.6-1.5-5.9-5.1-6.1-5.4-.2-.2-1.5-1.9-1.5-3.7s.9-2.6 1.3-3c.3-.4.7-.5 1-.5h.7c.2 0 .5-.1.8.6.3.8 1.1 2.6 1.2 2.8.1.2.2.4 0 .7-.1.2-.2.4-.4.6l-.6.7c-.2.2-.4.4-.2.8.2.4 1 1.7 2.2 2.7 1.5 1.4 2.8 1.8 3.2 2 .4.2.6.2.9-.1.2-.3 1-1.2 1.3-1.6.3-.4.5-.3.9-.2.4.1 2.3 1.1 2.7 1.3.4.2.7.3.8.5.1.2.1 1-.1 1.6z"/></svg>
+</a>
+<div id="toast"></div>
+<script>
+/* ============================================================
+   Premiumnumbers.LK — Application Script
+   CONFIG: change WHATSAPP_NUMBER to your real number.
+   ============================================================ */
+const WHATSAPP_NUMBER = '94771234567'; // ← Replace with your WhatsApp number (94...)
+const ADMIN_PASSWORD  = 'admin123';    // ← Change your admin password
+
+/* ---------- Sample product data ---------- */
+const SAMPLE_PRODUCTS = [
+  {id:1, number:'071 200 2007', network:'Dialog',  category:'VIP',      price:4500,  oldPrice:null, featured:true,  status:'available', img:null},
+  {id:2, number:'070 188 8800', network:'Mobitel', category:'Platinum', price:12500, oldPrice:15000,featured:true,  status:'available', img:null},
+  {id:3, number:'072 976 7767', network:'Hutch',   category:'VIP',      price:4500,  oldPrice:null, featured:false, status:'available', img:null},
+  {id:4, number:'077 777 7777', network:'Dialog',  category:'Platinum', price:85000, oldPrice:null, featured:true,  status:'available', img:null},
+  {id:5, number:'071 111 1111', network:'Dialog',  category:'Platinum', price:65000, oldPrice:null, featured:false, status:'available', img:null},
+  {id:6, number:'078 555 5555', network:'Hutch',   category:'Gold',     price:38000, oldPrice:45000,featured:false, status:'available', img:null},
+  {id:7, number:'075 123 4321', network:'Airtel',  category:'Special',  price:9500,  oldPrice:null, featured:false, status:'available', img:null},
+  {id:8, number:'077 100 0001', network:'Dialog',  category:'Gold',     price:15000, oldPrice:null, featured:false, status:'available', img:null},
+  {id:9, number:'072 345 6543', network:'Hutch',   category:'Special',  price:7500,  oldPrice:9000, featured:false, status:'available', img:null},
+  {id:10,number:'070 999 9990', network:'Mobitel', category:'Gold',     price:42000, oldPrice:null, featured:true,  status:'available', img:null},
+  {id:11,number:'071 234 5678', network:'Dialog',  category:'Special',  price:5500,  oldPrice:null, featured:false, status:'sold',      img:null},
+  {id:12,number:'075 888 8888', network:'Airtel',  category:'Platinum', price:55000, oldPrice:62000,featured:false, status:'available', img:null},
+  {id:13,number:'077 121 2121', network:'Dialog',  category:'VIP',      price:18500, oldPrice:null, featured:false, status:'available', img:null},
+  {id:14,number:'070 700 7007', network:'Mobitel', category:'VIP',      price:22000, oldPrice:26000,featured:true,  status:'available', img:null},
+  {id:15,number:'078 000 0008', network:'Hutch',   category:'Gold',     price:48000, oldPrice:null, featured:false, status:'available', img:null},
+  {id:16,number:'075 456 6544', network:'Airtel',  category:'Special',  price:6800,  oldPrice:null, featured:false, status:'available', img:null},
+];
+
+/* ---------- State (persisted in Local Storage) ---------- */
+let products = load('pn_products', SAMPLE_PRODUCTS);
+let cart     = load('pn_cart', []);
+let orders   = load('pn_orders', []);
+function load(key, fallback){
+  try{ const v = localStorage.getItem(key); return v ? JSON.parse(v) : structuredClone(fallback); }
+  catch(e){ return structuredClone(fallback); }
+}
+function persist(){ localStorage.setItem('pn_products', JSON.stringify(products)); }
+function persistCart(){ localStorage.setItem('pn_cart', JSON.stringify(cart)); updateCartCount(); }
+function persistOrders(){ localStorage.setItem('pn_orders', JSON.stringify(orders)); }
+
+/* ---------- Helpers ---------- */
+const fmt = n => 'Rs. ' + Number(n).toLocaleString('en-LK');
+const digitsOnly = s => (s||'').replace(/\D/g,'');
+function isVIPPattern(num){
+  const d = digitsOnly(num).slice(-7);
+  if(/^(\d)\1{5,}$/.test(d)) return 'MEGA REPEAT';              // 7777777
+  if(/^(\d{2})\1{2,}$/.test(d)) return 'DOUBLE PAIR';           // 121212
+  if(/^(\d)\1{2}(\d)\1{2}$/.test(d)) return 'MIRROR';           // 777111
+  if(/(\d)\1{3}/.test(d)) return '4-REPEAT';                    // 8888
+  if('0123456789'.includes(d) || '9876543210'.includes(d)) return 'SEQUENTIAL';
+  return '';
+}
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  clearTimeout(t._h); t._h = setTimeout(()=>t.classList.remove('show'), 2200);
+}
+function openModal(id){ document.getElementById(id).classList.add('open'); }
+function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+function toggleMenu(){ document.getElementById('navLinks').classList.toggle('open'); }
+function toggleDrawer(open){
+  document.getElementById('cartDrawer').classList.toggle('open', open);
+  document.getElementById('drawerBg').classList.toggle('open', open);
+  if(open) renderCart();
+}
+function openWhatsAppGeneral(){
+  const msg = encodeURIComponent('Hello Premiumnumbers.LK, I would like to inquire about your VIP mobile numbers.');
+  window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+msg, '_blank');
+}
+document.getElementById('waFloat').href =
+  'https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent('Hello Premiumnumbers.LK, I would like to inquire about your VIP mobile numbers.');
+
+/* ---------- Product card template ---------- */
+function cardHTML(p){
+  const vip = isVIPPattern(p.number);
+  const sold = p.status === 'sold';
+  const imgTag = p.img ? '<img src="'+p.img+'" style="border-radius:10px;margin-bottom:14px;max-height:120px;object-fit:cover;width:100%">' : '';
+  return '<div class="p-card'+(sold?' sold':'')+'">'+
+    '<div class="badge'+(sold?' sold-badge':'')+'">'+(sold?'Sold':p.category)+'</div>'+
+    imgTag+
+    '<div class="p-provider"><span class="dot dot-'+p.network+'"></span>'+p.network+'</div>'+
+    '<div class="p-number">'+p.number+'</div>'+
+    '<div class="p-pattern">'+(vip ? '✦ '+vip+' ✦' : '&nbsp;')+'</div>'+
+    '<div class="p-price-row"><span class="p-price">'+fmt(p.price)+'</span>'+
+      (p.oldPrice ? '<span class="p-old-price">'+fmt(p.oldPrice)+'</span>' : '')+'</div>'+
+    '<div class="p-actions">'+
+      (sold
+        ? '<button class="btn btn-outline" disabled style="opacity:.5;cursor:not-allowed">Sold Out</button>'
+        : '<button class="btn btn-gold" onclick="buyNow('+p.id+')">Buy Now</button>')+
+      '<button class="wish-btn" title="WhatsApp inquiry" onclick="inquireWhatsApp('+p.id+')"><svg viewBox="0 0 32 32" width="18" height="18" fill="#25d366"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.3c1.9 1 4 1.6 6.2 1.6h.5c6.6 0 12-5.3 12-11.9S22.6 3 16 3zm6.9 16.9c-.3.8-1.7 1.6-2.4 1.7-.6.1-1.4.1-2.3-.1-.5-.2-1.2-.4-2-.8-3.6-1.5-5.9-5.1-6.1-5.4-.2-.2-1.5-1.9-1.5-3.7s.9-2.6 1.3-3c.3-.4.7-.5 1-.5h.7c.2 0 .5-.1.8.6.3.8 1.1 2.6 1.2 2.8.1.2.2.4 0 .7-.1.2-.2.4-.4.6l-.6.7c-.2.2-.4.4-.2.8.2.4 1 1.7 2.2 2.7 1.5 1.4 2.8 1.8 3.2 2 .4.2.6.2.9-.1.2-.3 1-1.2 1.3-1.6.3-.4.5-.3.9-.2.4.1 2.3 1.1 2.7 1.3.4.2.7.3.8.5.1.2.1 1-.1 1.6z"/></svg></button>'+
+    '</div>'+
+    '<div class="p-status '+(sold?'soldtxt':'avail')+'"><span>'+(sold?'● Sold':'● Available')+'</span></div>'+
+  '</div>';
+}
+
+/* ---------- Renderers ---------- */
+function getFiltered(){
+  const q   = digitsOnly(document.getElementById('searchInput').value.trim());
+  const net = document.getElementById('filterNetwork').value;
+  const min = parseFloat(document.getElementById('filterMin').value) || 0;
+  const max = parseFloat(document.getElementById('filterMax').value) || Infinity;
+  const sort= document.getElementById('sortSelect').value;
+  const vip = document.getElementById('chkVIP').checked;
+  const av  = document.getElementById('chkAvail').checked;
+  let list = products.filter(p=>{
+    if(q && !digitsOnly(p.number).includes(q)) return false;
+    if(net && p.network !== net) return false;
+    if(p.price < min || p.price > max) return false;
+    if(vip && !isVIPPattern(p.number)) return false;
+    if(av && p.status !== 'available') return false;
+    return true;
+  });
+  if(sort==='low')  list.sort((a,b)=>a.price-b.price);
+  if(sort==='high') list.sort((a,b)=>b.price-a.price);
+  return list;
+}
+function renderShop(){
+  const list = getFiltered();
+  const grid = document.getElementById('productGrid');
+  grid.innerHTML = list.map(cardHTML).join('');
+  document.getElementById('noResults').style.display = list.length ? 'none' : 'block';
+}
+function renderSections(){
+  const avail = products.filter(p=>p.status==='available');
+  document.getElementById('featuredGrid').innerHTML = avail.filter(p=>p.featured).slice(0,4).map(cardHTML).join('') || '<p style="color:var(--grey)">No featured numbers yet.</p>';
+  document.getElementById('latestGrid').innerHTML    = avail.slice(-4).reverse().map(cardHTML).join('');
+  document.getElementById('offersGrid').innerHTML  = avail.filter(p=>p.oldPrice).slice(0,4).map(cardHTML).join('') || '<p style="color:var(--grey)">No active offers at the moment.</p>';
+  document.getElementById('statNums').textContent  = products.length + '+';
+}
+function renderCategories(){
+  const cats = [
+    {name:'Dialog',  icon:'🔴', desc:'07X prefix premium Dialog numbers'},
+    {name:'Hutch',   icon:'🟠', desc:'Rising star network — hot numbers'},
+    {name:'Mobitel', icon:'🔵', desc:'Sri Lanka\'s premier network picks'},
+    {name:'Airtel',  icon:'🩷', desc:'Affordable stylish Airtel numbers'},
+    {name:'VIP',     icon:'👑', desc:'Exclusive top-tier VIP numbers'},
+    {name:'Gold',    icon:'🥇', desc:'Golden repeating digit patterns'},
+    {name:'Platinum',icon:'💎', desc:'Ultra-rare platinum grade numbers'},
+    {name:'Special', icon:'⭐', desc:'Unique & memorable combinations'},
+  ];
+  document.getElementById('catGrid').innerHTML = cats.map(c=>{
+    const n = c.name==='VIP'||c.name==='Gold'||c.name==='Platinum'||c.name==='Special'
+      ? products.filter(p=>p.category===c.name).length
+      : products.filter(p=>p.network===c.name).length;
+    return '<div class="cat-card reveal" onclick="filterByCategory(\''+c.name+'\')">'+
+      '<div class="cat-icon">'+c.icon+'</div><h3>'+c.name+' Numbers</h3><p>'+c.desc+'</p>'+
+      '<span class="count">'+n+' NUMBERS →</span></div>';
+  }).join('');
+}
+function filterByCategory(name){
+  const sel = document.getElementById('filterNetwork');
+  const networks = ['Dialog','Hutch','Mobitel','Airtel'];
+  document.getElementById('chkVIP').checked = false;
+  if(networks.includes(name)){ sel.value = name; }
+  else { sel.value = ''; document.getElementById('searchInput').value = ''; applyCategoryFilter(name); }
+  renderShop();
+  document.getElementById('shop').scrollIntoView({behavior:'smooth'});
+}
+function applyCategoryFilter(cat){
+  // category filtering is done via a temporary global used in getFiltered
+  window._catFilter = cat;
+}
+const origGetFiltered = getFiltered;
+</script>
+<script>
+/* Enhanced filter (supports category cards) — overrides earlier declaration */
+function getFiltered(){
+  const q   = digitsOnly(document.getElementById('searchInput').value.trim());
+  const net = document.getElementById('filterNetwork').value;
+  const min = parseFloat(document.getElementById('filterMin').value) || 0;
+  const max = parseFloat(document.getElementById('filterMax').value) || Infinity;
+  const sort= document.getElementById('sortSelect').value;
+  const vip = document.getElementById('chkVIP').checked;
+  const av  = document.getElementById('chkAvail').checked;
+  const cat = window._catFilter || '';
+  let list = products.filter(p=>{
+    if(q && !digitsOnly(p.number).includes(q)) return false;
+    if(net && p.network !== net) return false;
+    if(cat && p.category !== cat) return false;
+    if(p.price < min || p.price > max) return false;
+    if(vip && !isVIPPattern(p.number)) return false;
+    if(av && p.status !== 'available') return false;
+    return true;
+  });
+  if(sort==='low')  list.sort((a,b)=>a.price-b.price);
+  if(sort==='high') list.sort((a,b)=>b.price-a.price);
+  return list;
+}
+/* clearing search resets category filter */
+document.getElementById('searchInput').addEventListener('input', e=>{
+  if(!e.target.value.trim()) window._catFilter = '';
+  renderShop();
+});
+
+/* ---------- Cart ---------- */
+function updateCartCount(){
+  document.getElementById('cartCount').textContent =
+    cart.reduce((s,i)=>s+i.qty,0);
+}
+function addToCart(id){
+  const p = products.find(x=>x.id===id);
+  if(!p || p.status!=='available'){ toast('This number is not available'); return; }
+  const item = cart.find(i=>i.id===id);
+  if(item) item.qty++;
+  else cart.push({id:p.id, qty:1});
+  persistCart(); toast('✓ Added to cart');
+}
+function buyNow(id){
+  addToCart(id);
+  openCheckout();
+}
+function changeQty(id, d){
+  const item = cart.find(i=>i.id===id);
+  if(!item) return;
+  item.qty += d;
+  if(item.qty < 1) cart = cart.filter(i=>i.id!==id);
+  persistCart(); renderCart();
+}
+function removeFromCart(id){
+  cart = cart.filter(i=>i.id!==id);
+  persistCart(); renderCart(); toast('Removed from cart');
+}
+function cartTotal(){
+  return cart.reduce((s,i)=>{
+    const p = products.find(x=>x.id===i.id);
+    return p ? s + p.price*i.qty : s;
+  },0);
+}
+function renderCart(){
+  const body = document.getElementById('cartBody');
+  if(!cart.length){
+    body.innerHTML = '<div class="empty">🛒<br><br>Your cart is empty.<br>Browse our VIP numbers!</div>';
+  } else {
+    body.innerHTML = cart.map(i=>{
+      const p = products.find(x=>x.id===i.id); if(!p) return '';
+      return '<div class="cart-item"><div><div class="num">'+p.number+'</div><div class="pr">'+fmt(p.price)+'</div></div>'+
+        '<div class="qty"><button onclick="changeQty('+p.id+',-1)">−</button><span>'+i.qty+'</span><button onclick="changeQty('+p.id+',1)">+</button></div>'+
+        '<button class="rm" onclick="removeFromCart('+p.id+')" title="Remove">🗑</button></div>';
+    }).join('');
+  }
+  document.getElementById('cartTotal').textContent = fmt(cartTotal());
+}
+
+/* ---------- Checkout ---------- */
+function openCheckout(){
+  if(!cart.length){ toast('Your cart is empty'); return; }
+  toggleDrawer(false);
+  document.getElementById('checkoutSummary').innerHTML =
+    cart.map(i=>{
+      const p = products.find(x=>x.id===i.id);
+      return p ? '<div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #333"><span>'+p.number+' × '+i.qty+'</span><b style="color:var(--gold)">'+fmt(p.price*i.qty)+'</b></div>' : '';
+    }).join('') +
+    '<div style="display:flex;justify-content:space-between;padding-top:12px;font-size:1.1rem"><span>Total</span><b style="color:var(--gold)">'+fmt(cartTotal())+'</b></div>';
+  openModal('checkoutModal');
+}
+function placeOrder(){
+  const name = document.getElementById('coName').value.trim();
+  const phone= document.getElementById('coPhone').value.trim();
+  if(!name || !phone){ toast('Please fill your name and phone'); return; }
+  const items = cart.map(i=>{
+    const p = products.find(x=>x.id===i.id);
+    return p ? {number:p.number, price:p.price, qty:i.qty, id:p.id} : null;
+  }).filter(Boolean);
+  const order = {
+    id: Date.now(), date: new Date().toLocaleString('en-LK'),
+    customer: name, phone, note: document.getElementById('coNote').value.trim(),
+    items, total: cartTotal()
+  };
+  orders.push(order); persistOrders();
+  items.forEach(it=>{
+    const p = products.find(x=>x.id===it.id);
+    if(p){ p.status='sold'; }
+  });
+  persist();
+  cart = []; persistCart();
+  // Notify owner on WhatsApp
+  const lines = items.map(it=>'• '+it.number+' × '+it.qty+' — '+fmt(it.price*it.qty)).join('\n');
+  const msg = encodeURIComponent('🛒 NEW ORDER — Premiumnumbers.LK\nCustomer: '+name+' ('+phone+')\n'+lines+'\nTotal: '+fmt(order.total));
+  window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+msg, '_blank');
+  closeModal('checkoutModal');
+  document.getElementById('successMsg').textContent =
+    'Thank you, '+name+'! Your order (Rs. '+order.total.toLocaleString()+') has been received. Our team will contact you at '+phone+' shortly.';
+  openModal('successModal');
+  renderShop(); renderSections(); renderAdmin();
+}
+
+/* ---------- WhatsApp inquiry per product ---------- */
+function inquireWhatsApp(id){
+  const p = products.find(x=>x.id===id);
+  if(!p) return;
+  const msg = encodeURIComponent('Hello Premiumnumbers.LK, I am interested in purchasing this mobile number: '+p.number+'. Price: Rs. '+p.price.toLocaleString()+'.');
+  window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+msg, '_blank');
+}
+
+/* ---------- Contact & newsletter ---------- */
+function submitContact(e){
+  e.preventDefault();
+  const name = document.getElementById('cName').value.trim();
+  const phone= document.getElementById('cPhone').value.trim();
+  const msg  = document.getElementById('cMsg').value.trim();
+  const wa = encodeURIComponent('📩 Website Enquiry from '+name+' ('+phone+')\n\n'+msg);
+  window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+wa, '_blank');
+  e.target.reset();
+  toast('✓ Message sent! We will reply soon.');
+}
+function subscribeNews(e){
+  e.preventDefault();
+  toast('✓ Subscribed! Welcome to the VIP list.');
+  document.getElementById('newsEmail').value = '';
+}
+
+/* ---------- Admin ---------- */
+let adminAuthed = false;
+function openAdmin(){
+  openModal('adminModal');
+  document.getElementById('adminLogin').style.display = adminAuthed ? 'none' : 'block';
+  document.getElementById('adminPanel').style.display = adminAuthed ? 'block' : 'none';
+  if(adminAuthed) renderAdmin();
+}
+function adminLogin(){
+  const pass = document.getElementById('adminPass').value;
+  if(pass === ADMIN_PASSWORD){
+    adminAuthed = true;
+    document.getElementById('adminLogin').style.display = 'none';
+    document.getElementById('adminPanel').style.display = 'block';
+    renderAdmin(); toast('✓ Welcome back, Admin');
+  } else toast('✗ Incorrect password');
+}
+function adminLogout(){ adminAuthed = false; closeModal('adminModal'); }
+function adminTab(tab, btn){
+  document.querySelectorAll('.admin-tabs button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('tab-products').style.display = tab==='products' ? 'block' : 'none';
+  document.getElementById('tab-orders').style.display   = tab==='orders'   ? 'block' : 'none';
+}
+function renderAdmin(){
+  const avail = products.filter(p=>p.status==='available').length;
+  const sold  = products.filter(p=>p.status==='sold');
+  const sales = sold.reduce((s,p)=>s+p.price,0);
+  document.getElementById('aTotal').textContent = products.length;
+  document.getElementById('aAvail').textContent = avail;
+  document.getElementById('aSold').textContent  = sold.length;
+  document.getElementById('aSales').textContent = fmt(sales);
+  document.getElementById('adminTableBody').innerHTML = products.map(p=>
+    '<tr><td style="font-family:monospace;font-weight:700">'+p.number+'</td>'+
+    '<td><span class="dot dot-'+p.network+'" style="display:inline-block;margin-right:6px"></span>'+p.network+'</td>'+
+    '<td>'+p.category+'</td><td>'+fmt(p.price)+'</td>'+
+    '<td class="'+(p.status==='sold'?'st-sold':'st-avail')+'">'+(p.status==='sold'?'Sold':'Available')+'</td>'+
+    '<td style="white-space:nowrap">'+
+      '<button class="tbl-btn" onclick="editProduct('+p.id+')">✏️ Edit</button>'+
+      '<button class="tbl-btn" onclick="toggleStatus('+p.id+')">'+(p.status==='sold'?'↩ Available':'✔ Mark Sold')+'</button>'+
+      '<button class="tbl-btn del" onclick="deleteProduct('+p.id+')">🗑 Delete</button>'+
+    '</td></tr>'
+  ).join('');
+  // orders
+  const ob = document.getElementById('ordersTableBody');
+  document.getElementById('noOrders').style.display = orders.length ? 'none' : 'block';
+  ob.innerHTML = orders.map(o=>
+    '<tr><td>'+o.date+'</td><td>'+o.customer+'<br><small style="color:var(--grey)">'+o.phone+'</small></td>'+
+    '<td>'+o.items.map(i=>i.number+' × '+i.qty).join('<br>')+'</td>'+
+    '<td style="color:var(--gold);font-weight:700">'+fmt(o.total)+'</td>'+
+    '<td><button class="tbl-btn del" onclick="deleteOrder('+o.id+')">Delete</button></td></tr>'
+  ).join('');
+}
+let pendingImg = null;
+document.getElementById('pImage').addEventListener('change', function(){
+  const file = this.files[0];
+  if(!file){ pendingImg = null; return; }
+  const r = new FileReader();
+  r.onload = e => { pendingImg = e.target.result; toast('✓ Image loaded'); };
+  r.readAsDataURL(file);
+});
+function saveProduct(e){
+  e.preventDefault();
+  const id   = document.getElementById('pId').value;
+  const data = {
+    number  : document.getElementById('pNumber').value.trim(),
+    price   : parseFloat(document.getElementById('pPrice').value),
+    network : document.getElementById('pNetwork').value,
+    category: document.getElementById('pCategory').value,
+    oldPrice: parseFloat(document.getElementById('pOldPrice').value) || null,
+    featured: document.getElementById('pFeatured').checked
+  };
+  if(id){
+    const p = products.find(x=>x.id===+id);
+    Object.assign(p, data);
+    if(pendingImg) p.img = pendingImg;
+    toast('✓ Product updated');
+  } else {
+    products.push(Object.assign({ id: Date.now(), status:'available', img: pendingImg }, data));
+    toast('✓ Product added');
+  }
+  persist(); resetProductForm(); renderAdmin(); renderShop(); renderSections(); renderCategories();
+}
+function editProduct(id){
+  const p = products.find(x=>x.id===id); if(!p) return;
+  document.getElementById('pId').value = p.id;
+  document.getElementById('pNumber').value = p.number;
+  document.getElementById('pPrice').value = p.price;
+  document.getElementById('pNetwork').value = p.network;
+  document.getElementById('pCategory').value = p.category;
+  document.getElementById('pOldPrice').value = p.oldPrice || '';
+  document.getElementById('pFeatured').checked = !!p.featured;
+  pendingImg = null;
+  document.getElementById('productForm').scrollIntoView({behavior:'smooth', block:'nearest'});
+}
+function resetProductForm(){
+  document.getElementById('productForm').reset();
+  document.getElementById('pId').value = '';
+  pendingImg = null;
+}
+function deleteProduct(id){
+  if(!confirm('Delete this number permanently?')) return;
+  products = products.filter(p=>p.id!==id);
+  cart = cart.filter(i=>i.id!==id); persistCart();
+  persist(); renderAdmin(); renderShop(); renderSections(); renderCategories();
+  toast('Product deleted');
+}
+function toggleStatus(id){
+  const p = products.find(x=>x.id===id); if(!p) return;
+  p.status = p.status==='sold' ? 'available' : 'sold';
+  persist(); renderAdmin(); renderShop(); renderSections();
+  toast(p.status==='sold' ? 'Marked as Sold' : 'Marked as Available');
+}
+function deleteOrder(id){
+  if(!confirm('Delete this order record?')) return;
+  orders = orders.filter(o=>o.id!==id);
+  persistOrders(); renderAdmin();
+}
+
+/* ---------- Toolbar events ---------- */
+['filterNetwork','sortSelect','filterMin','filterMax','chkVIP','chkAvail'].forEach(id=>{
+  document.getElementById(id).addEventListener('change', renderShop);
+});
+
+/* ---------- Scroll reveal ---------- */
+const io = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target); } });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ---------- Init ---------- */
+renderCategories(); renderShop(); renderSections(); updateCartCount(); renderCart();
+</script>
+</body>
+</html>
